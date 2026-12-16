@@ -1,9 +1,5 @@
 <h1 align="center">Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30px" /> I'm Vo Nguyen Bao Ngoc (Audrey)</h1>
-<h3 align="center">Data Engineer | Data Analyst | Fintech & ML Enthusiast</h3>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=Audrey175&theme=react&hide_border=true&border_radius=4.4&mode=weekly" alt="GitHub Streak" />
-</p>
+<h3 align="center">Data Engineer | Data Analyst</h3>
 
 ---
 
